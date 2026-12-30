@@ -2,7 +2,7 @@
 kotlinVersion = "2.4.21"
 # Lowest kotlin-stdlib published as Konsist dependency, keep aligned with "apiVersion" (see DeveloperReadme.md "Kotlin Compatibility")
 kotlinStdlibVersion = "2.0.21"
-jUnitVersion = "5.14.4"
+jUnitVersion = "5.14.5"
 ktlintCliVersion = "1.8.0"
 # Raises minimum consumer Kotlin version when upgraded (see DeveloperReadme.md "Kotlin Compatibility")
 coroutinesVersion = "1.9.0"
