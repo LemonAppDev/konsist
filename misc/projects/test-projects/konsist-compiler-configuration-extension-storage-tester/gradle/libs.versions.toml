@@ -6,7 +6,7 @@ kotlinVersion = "2.3.21"
 kotlinBom = { module = "org.jetbrains.kotlin:kotlin-bom", version.ref = "kotlinVersion" }
 kotlinStdlibJdk8 = { module = "org.jetbrains.kotlin:kotlin-stdlib-jdk8" }
 kotlinCompilerEmbeddable = { module = "org.jetbrains.kotlin:kotlin-compiler-embeddable" }
-junitJupiterEngine = "org.junit.jupiter:junit-jupiter-engine:5.14.4"
+junitJupiterEngine = "org.junit.jupiter:junit-jupiter-engine:5.14.5"
 junitPlatformLauncher = "org.junit.platform:junit-platform-launcher:6.1.3"
 kluent = "org.amshove.kluent:kluent:1.73"
 # Newest version will be retrieved from mavenLocal

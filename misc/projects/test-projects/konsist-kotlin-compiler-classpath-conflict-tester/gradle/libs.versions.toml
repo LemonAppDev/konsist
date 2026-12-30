@@ -3,7 +3,7 @@ kotlinVersion = "2.4.21"
 
 [libraries]
 kotlinCompiler = { module = "org.jetbrains.kotlin:kotlin-compiler", version.ref = "kotlinVersion" }
-junitJupiterEngine = "org.junit.jupiter:junit-jupiter-engine:5.14.4"
+junitJupiterEngine = "org.junit.jupiter:junit-jupiter-engine:5.14.5"
 junitPlatformLauncher = "org.junit.platform:junit-platform-launcher:6.1.3"
 kluent = "org.amshove.kluent:kluent:1.73"
 # Newest version will be retrieved from mavenLocal
