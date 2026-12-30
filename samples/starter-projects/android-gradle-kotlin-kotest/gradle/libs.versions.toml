@@ -7,7 +7,7 @@ lifecycleRuntimeKtx = "2.11.1"
 activityCompose = "1.13.1"
 composeBom = "2026.12.00"
 konsist = "1.0.0-beta.1"
-kotest = "6.2.7"
+kotest = "6.3.0"
 appcompat = "1.8.0"
 
 [libraries]
